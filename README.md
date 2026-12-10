@@ -1,58 +1,118 @@
-# Sandeep Y G — Python Backend Developer Portfolio
+# Sandeep Y G | Python Backend Developer
 
-A responsive, full-viewport single-page developer portfolio built with semantic HTML5, modern CSS, and vanilla JavaScript, deployed on Vercel.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Developer-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python Developer"/>
+  <img src="https://img.shields.io/badge/Backend-Development-green?style=for-the-badge" alt="Backend Development"/>
+  <img src="https://img.shields.io/badge/Portfolio-Live-success?style=for-the-badge" alt="Portfolio Live"/>
+</p>
 
-- **Live Website:** [portfolio-website-2-olive.vercel.app](https://portfolio-website-2-olive.vercel.app/)
-- **GitHub Repository:** [github.com/sandeep52003/Portfolio-Website-2](https://github.com/sandeep52003/Portfolio-Website-2)
-- **LinkedIn:** [linkedin.com/in/sandeep-y-g-329748241](https://www.linkedin.com/in/sandeep-y-g-329748241/)
+Welcome to my personal developer portfolio! This project is a responsive, single-page portfolio website built using **HTML5, CSS3, and Vanilla JavaScript**, showcasing my technical skills, projects, certifications, and professional background.
 
----
+🌐 **Live Portfolio:** [Visit Website](https://portfolio-website-2-olive.vercel.app/)
 
-## About Me
+💻 **GitHub:** [Sandeep52003](https://github.com/sandeep52003)
 
-I am an Electronics and Communication Engineering graduate (**8.4 CGPA**, Maharaja Institute of Technology, Mysuru / VTU, 2021–2025) with a strong foundation in **Python**, **SQL**, **FastAPI**, **Django**, **Flask**, and **REST API** development. During my NSDC AI & Python internship with **Edunet Foundation** (Oct 2024 – Mar 2025) and independent project builds, I have developed backend services, machine learning prediction interfaces, and IoT automation prototypes focused on clean code and practical problem solving.
-
----
-
-## Key Features
-
-- **Full-Viewport Responsive Layout:** Fluid layout (`320px` mobile to `1440px+` desktop) with sticky glass navigation, a mobile drawer menu, scroll-progress indicator, and zero horizontal overflow.
-- **Featured Projects & Interactive Demos:**
-  - **Rainfall Prediction Web App (GreenAI):** Random Forest weather prediction model (`76%` accuracy) served through a FastAPI interface ([View Repository](https://github.com/sandeep52003/rainfall_prediction-GreenAI)).
-  - **URL Shortener REST API:** Includes an interactive live URL shortener simulation generating short links and HTTP status responses (`201 CREATED`).
-  - **IoT-Based Smart Hydroponics System:** Automated smart-farming prototype using an ESP8266 microcontroller, DHT11 and LDR sensors, relay automation for grow lights/fan/water pump, I2C LCD display, and Blynk cloud monitoring.
-- **Filterable Certificates Showcase:** Interactive gallery of **10 certificates and awards** across technical and leadership categories with full-resolution lightbox previewing:
-  - *AWS Cloud Practitioner Essentials* — Amazon Web Services
-  - *SQL and Relational Databases 101 (DB0101EN)* — IBM Skills Network / Cognitive Class
-  - *JavaScript Essentials 1* — Cisco Networking Academy & JS Institute
-  - *Green Skills and Artificial Intelligence (Skills4Future)* — Edunet Foundation, AICTE & Shell
-  - *Git & GitHub with AI Bootcamp* — LetsUpgrade, NSDC & GDG MAD
-  - *Hack 4 Mysore* — MIT Mysore & Unstop
-  - *HAXLR8 Hackathon Coordinator* — Dept. of ECE, MIT Mysore
-  - *Seva Mitra Award* — Youth For Seva (Mysuru)
-  - *Chiguru 2024 & Chiguru 2023 Volunteering* — Youth For Seva (Mysuru)
-- **Recruiter-Ready Contact Actions:** One-click copy buttons for email (`sandeepsandy52003@gmail.com`) and phone (`+91 9901947181`), direct résumé PDF access (`Sandeep_Y_G_Resume.pdf`), and a direct message form.
+🔗 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/sandeep-y-g-329748241/)
 
 ---
 
-## Tech Stack
+## 👨‍💻 About Me
 
-- **Languages:** Python, SQL, C, C++
-- **Backend & Web:** FastAPI, Django, Flask, REST APIs, Python Socket Programming
-- **Data & ML:** Data Analysis, Data Visualization, Machine Learning Fundamentals, Random Forest
-- **Cloud & Tools:** AWS Fundamentals, Git, GitHub, HTML5, CSS3, JavaScript, Vercel
+I am an Electronics and Communication Engineering graduate from **Maharaja Institute of Technology, Mysuru**, affiliated with Visvesvaraya Technological University (VTU), with an academic CGPA of **8.4 (2021–2025)**.
+
+I am interested in Python development, backend engineering, database management, and building practical software applications.
+
+My experience includes an AI and Python internship with **Edunet Foundation (NSDC)** and independent technical projects involving backend development, machine learning, and IoT automation.
+
+I enjoy solving problems, exploring new technologies, and continuously improving my software development skills.
 
 ---
 
-## Project Structure
+## 🚀 Portfolio Features
+
+### 1. Responsive Design
+- Full-viewport responsive layout.
+- Optimized for mobile, tablet, and desktop screens.
+- Sticky glass-effect navigation.
+- Mobile navigation drawer.
+- Scroll-progress indicator.
+- No horizontal overflow.
+
+### 2. Featured Projects
+
+**🌦️ Rainfall Prediction Web Application – GreenAI**
+- Machine learning-based rainfall prediction application.
+- Uses a Random Forest prediction model.
+- Reported model accuracy: 76%.
+- FastAPI-based application interface.
+- [View GitHub Repository](https://github.com/sandeep52003/rainfall_prediction-GreenAI)
+
+**🔗 URL Shortener REST API**
+- Backend application for generating shortened URLs.
+- REST API-based architecture.
+- Interactive URL shortening demonstration.
+- Displays HTTP response status codes, including `201 CREATED`.
+
+**🌱 IoT-Based Smart Hydroponics System**
+- Automated hydroponics monitoring and control prototype.
+- ESP8266 microcontroller.
+- DHT11 temperature and humidity sensor.
+- LDR light sensor.
+- Relay-based grow light, fan, and water pump automation.
+- I2C LCD display.
+- Blynk cloud monitoring.
+
+### 3. Certificates and Achievements
+
+An interactive certificate gallery featuring 10 certificates and achievements, with category filters and full-resolution image previews.
+
+| Certificate / Achievement | Organization |
+|---|---|
+| AWS Cloud Practitioner Essentials | Amazon Web Services |
+| SQL and Relational Databases 101 | IBM Skills Network |
+| JavaScript Essentials 1 | Cisco Networking Academy |
+| Green Skills and Artificial Intelligence | Edunet Foundation, AICTE & Shell |
+| Git & GitHub with AI Bootcamp | LetsUpgrade, NSDC & GDG MAD |
+| Hack 4 Mysore | MIT Mysore & Unstop |
+| HAXLR8 Hackathon Coordinator | Department of ECE, MIT Mysore |
+| Seva Mitra Award | Youth For Seva |
+| Chiguru 2024 Volunteering | Youth For Seva |
+| Chiguru 2023 Volunteering | Youth For Seva |
+
+### 4. Contact and Resume
+- Direct email contact.
+- One-click email and phone number copying.
+- Downloadable PDF resume.
+- Interactive contact form.
+
+---
+
+## 🛠️ Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Programming Languages | Python, SQL, C, C++ |
+| Backend Development | FastAPI, Django, Flask, REST APIs |
+| Data & Machine Learning | Data Analysis, Data Visualization, Random Forest |
+| Frontend | HTML5, CSS3, JavaScript |
+| Tools & Platforms | Git, GitHub, AWS Fundamentals, Vercel |
+| IoT | ESP8266, Arduino, Blynk |
+
+---
+
+## 📂 Project Structure
 
 ```text
-├── index.html                          # Main portfolio page, styles, and interactive scripts
-├── Sandeep_Y_G_Resume.pdf              # Downloadable résumé PDF
+Portfolio-Website-2/
+│
+├── index.html
+├── Sandeep_Y_G_Resume.pdf
+│
 ├── images/
-│   ├── sandeep-hoodie-portrait.jpg     # Hero portrait image
-│   ├── project1-screenshot1.jpg        # Rainfall prediction web app screenshot
-│   └── hydroponics-prototype.jpg       # IoT hydroponics hardware prototype photo
+│   ├── sandeep-hoodie-portrait.jpg
+│   ├── project1-screenshot1.jpg
+│   └── hydroponics-prototype.jpg
+│
 └── certificates/
     ├── aws-cloud-practitioner.jpg
     ├── ibm-sql-databases.jpg
@@ -64,19 +124,67 @@ I am an Electronics and Communication Engineering graduate (**8.4 CGPA**, Mahara
     ├── yfs-seva-mitra.jpg
     ├── yfs-chiguru-2024.jpg
     └── yfs-chiguru-2023.jpg
+```
 
-Local Setup & Deployment
-Clone the repository:
+---
 
-Bash
-git clone [https://github.com/sandeep52003/Portfolio-Website-2.git](https://github.com/sandeep52003/Portfolio-Website-2.git)
-Open index.html in any modern web browser (or run a local static server such as VS Code Live Server).
+## 💻 Local Setup
 
-Push commits to main to deploy automatically on Vercel with zero build configuration required.
+Follow these steps to run the portfolio locally.
 
-Contact
-Email: sandeepsandy52003@gmail.com
+**1. Clone the repository**
 
-Phone: +91 9901947181
+```bash
+git clone https://github.com/sandeep52003/Portfolio-Website-2.git
+```
 
-Location: Bengaluru / Mysuru, Karnataka, India
+**2. Navigate to the project directory**
+
+```bash
+cd Portfolio-Website-2
+```
+
+**3. Run the project**
+
+Open `index.html` in your browser.
+
+Alternatively, use the Live Server extension in Visual Studio Code.
+
+---
+
+## 🌐 Deployment
+
+This portfolio is deployed using **Vercel**.
+
+To deploy your own changes:
+
+1. Push your latest commits to the GitHub repository.
+2. Connect the repository to Vercel.
+3. Configure the project as a static website.
+4. Deploy the project.
+
+Vercel automatically deploys subsequent changes when new commits are pushed to the connected branch.
+
+---
+
+## 📬 Contact Me
+
+**Sandeep Y G**
+
+📍 Bengaluru / Mysuru, Karnataka, India
+
+📧 Email: [sandeepsandy52003@gmail.com](mailto:sandeepsandy52003@gmail.com)
+
+📞 Phone: [+91 9901947181](tel:+919901947181)
+
+💼 LinkedIn: [linkedin.com/in/sandeep-y-g-329748241](https://www.linkedin.com/in/sandeep-y-g-329748241/)
+
+🐙 GitHub: [github.com/sandeep52003](https://github.com/sandeep52003)
+
+---
+
+<p align="center">
+  <b>Building practical solutions through code.</b>
+  <br/>
+  Thanks for visiting my portfolio! ⭐
+</p>

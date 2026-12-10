@@ -1,20 +1,13 @@
-# Sandeep Y G — Portfolio Website
+# Sandeep Y G — Python Backend Developer Portfolio
 
-A responsive, single-page developer portfolio built with HTML, CSS, and vanilla JavaScript. Designed for static deployment on Vercel.
+Complete, responsive portfolio website with embedded portrait, project showcases, interactive URL shortener demo, 10 verified certificates with lightbox preview, and direct contact form.
 
 ## Deploy on Vercel
-1. Extract this ZIP into your repository folder.
-2. Commit and push to GitHub:
+1. Extract this ZIP into your GitHub repository folder.
+2. Push to `main`:
    ```bash
    git add .
-   git commit -m "Update portfolio layout, content, and assets"
+   git commit -m "Deploy complete portfolio with portrait and certificates"
    git push origin main
    ```
-3. Vercel will automatically deploy the updated commit.
-
-## Folder Structure
-- `index.html` — Semantic page structure, Open Graph metadata, SVG favicon, and updated project/experience copy
-- `styles.css` — Consolidated responsive stylesheet (desktop, tablet, and mobile breakpoints)
-- `script.js` — Mobile navigation toggle, scroll reveal observer, scroll progress bar, and one-click email copy
-- `Sandeep_Y_G_Resume.pdf` — Linked résumé PDF
-- `images/` — Portfolio portrait and project screenshots (`sandeep-hoodie-portrait.jpg`, `project1-screenshot1.jpg`, `hydroponics-prototype.jpg`)
+3. Vercel automatically deploys the static site with zero build configuration required.

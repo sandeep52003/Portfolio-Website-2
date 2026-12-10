@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandeep Y G – Python Developer</title>
+<meta name="description" content="Portfolio of Sandeep Y G, an Electronics and Communication Engineering graduate looking for a Python developer role.">
+<meta name="theme-color" content="#0a0914">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐍</text></svg>">
+<style>
+:root{
+  --bg:#0e1116; --surface:#161b22; --line:#262d38; --text:#e6e9ee; --muted:#9aa4b2;
+  --accent:#ffb454; --on-accent:#1a1204;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--text);font:16px/1.65 var(--font);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+h2{font-size:1.75rem;line-height:1.2;margin-bottom:28px;letter-spacing:-.01em}
+h3{font-size:1.15rem}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:rgba(14,17,22,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:56px}
+nav .logo{font-weight:700;text-decoration:none}
+nav ul{display:flex;gap:20px;list-style:none;padding:0}
+nav ul a{color:var(--muted);text-decoration:none;font-size:.92rem}
+nav ul a:hover{color:var(--text)}
+
+/* buttons */
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--text);text-decoration:none;font-weight:600;font-size:.92rem;transition:border-color .15s,background .15s}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.sm{padding:7px 14px;font-size:.85rem}
+.btn.off{opacity:.45;pointer-events:none}
+
+/* hero */
+.hero{padding:96px 0 72px}
+.hero h1{font-size:clamp(2.4rem,7vw,4rem);line-height:1.05;letter-spacing:-.03em;margin-bottom:16px}
+.hero p{color:var(--muted);font-size:1.15rem;max-width:34em;margin-bottom:28px}
+.hero .meta{font-size:.9rem;margin:-12px 0 28px;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+
+/* projects */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:28px}
+.card-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;align-items:baseline;margin-bottom:6px}
+.role{color:var(--muted);font-size:.9rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.tag{font:.78rem var(--mono);color:var(--accent);border:1px solid var(--line);background:var(--bg);padding:3px 10px;border-radius:999px}
+.part{margin-top:22px}
+.part h4{font-size:.95rem;color:var(--accent);margin-bottom:8px}
+.part p{color:var(--muted)}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;border:1.5px dashed var(--line);border-radius:10px;background:var(--bg);color:var(--muted);font-size:.85rem;padding:12px;overflow:hidden}
+.ph img{display:block;width:100%;height:100%;object-fit:contain}
+.ph.diagram{aspect-ratio:16/9;margin-bottom:10px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.shots .ph{aspect-ratio:4/3}
+.shots img{object-fit:cover}
+.badges{display:flex;flex-wrap:wrap;gap:10px}
+.badge{border:1px solid var(--accent);border-radius:10px;padding:8px 14px;line-height:1.25}
+.badge b{display:block;font-size:1.25rem;color:var(--accent)}
+.badge span{font-size:.8rem;color:var(--muted)}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.group{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
+.group h3{margin-bottom:12px}
+.group .tags{margin:0}
+
+/* experience */
+.item{padding:0 0 24px 20px;border-left:2px solid var(--line);position:relative;margin-left:4px}
+.item::before{content:"";position:absolute;left:-6px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.item .when{color:var(--muted);font-size:.85rem}
+.item ul{padding-left:18px;color:var(--muted);margin-top:6px}
+.item li{margin-bottom:4px}
+.sub{font-size:1.05rem;margin:32px 0 14px}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px;list-style:none;padding:0}
+.certs a{display:block;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);text-decoration:none;font-size:.92rem;line-height:1.4}
+.certs a:hover{border-color:var(--accent)}
+.certs small{display:block;color:var(--muted)}
+
+/* contact */
+.contact p{color:var(--muted);margin-bottom:20px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.85rem}
+
+@media (max-width:640px){
+  nav ul{gap:14px}
+  nav ul li:nth-child(n+4){display:none}
+  section{padding:56px 0}
+  .shots{grid-template-columns:1fr 1fr 1fr;gap:8px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* ---- animation layer ---- */
+.bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:20}
+.js .rv{opacity:0}
+.js .rv.in{opacity:1;animation:up .8s var(--d,0s) cubic-bezier(.2,.7,.2,1) backwards}
+@keyframes up{from{opacity:0;transform:translateY(28px)}}
+.btn{transition:transform .2s,border-color .15s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 20px color-mix(in srgb,var(--accent) 25%,transparent)}
+.tag{transition:transform .15s}
+.tag:hover{transform:translateY(-2px)}
+.item::before{animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 60%,transparent)}70%,100%{box-shadow:0 0 0 10px transparent}}
+nav ul a{position:relative}
+nav ul a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+nav ul a:hover::after{transform:scaleX(1)}
+.hero{position:relative;overflow:hidden}
+.hero .wrap{position:relative;z-index:1}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1}.js .rv.in{animation:none}.item::before,.caret,.hero::before,.ch{animation:none}.btn:hover,.tag:hover{transform:none}.bar{display:none}}
+
+/* TEMPLATE F: network (violet) */
+:root{--bg:#0a0914;--surface:#121022;--line:#241f3a;--text:#ece9f8;--muted:#a39fc4;--accent:#a78bfa;--on-accent:#150c2e}
+#net{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.ch{display:inline-block;animation:drop .7s var(--cd,0s) cubic-bezier(.2,.8,.2,1) backwards}
+@keyframes drop{from{opacity:0;transform:translateY(.7em) rotate(6deg)}}
+.card{transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .2s ease-out,border-color .2s}
+.card:hover{border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
+</style>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="logo" href="#top">Sandeep Y G</a>
+      <ul>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Internship</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- 1. HERO -->
+<section class="hero">
+  <div class="wrap">
+    <h1>Sandeep Y G</h1>
+    <p>Electronics and Communication Engineering graduate looking for a Python developer role.</p>
+    <p class="meta">Bengaluru, Karnataka, India</p>
+    <div class="actions">
+      <!-- Put your resume file next to index.html with this exact name -->
+      <a class="btn primary" href="Sandeep_Y_G_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      <a class="btn" href="https://github.com/sandeep52003" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/sandeep-y-g" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<!-- Education -->
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+
+    <div class="item">
+      <h3>B.E. in Electronics and Communication Engineering</h3>
+      <div class="when">Maharaja Institute of Technology, Mysuru (VTU) · 2021 – 2025 · 8.4 CGPA</div>
+    </div>
+
+    <div class="item">
+      <h3>Daksha PU College, Mysuru</h3>
+      <div class="when">KSEEB Board, PCMB · 2019 – 2021 · 78%</div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="group"><h3>Languages</h3>
+        <div class="tags"><span class="tag">Python</span><span class="tag">C</span><span class="tag">C++</span><span class="tag">SQL</span></div></div>
+      <div class="group"><h3>Frontend</h3>
+        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Bootstrap 5</span></div></div>
+      <div class="group"><h3>Backend</h3>
+        <div class="tags"><span class="tag">FastAPI</span><span class="tag">Django</span><span class="tag">Django REST Framework</span><span class="tag">Flask</span><span class="tag">Flask-WTF</span><span class="tag">REST APIs</span><span class="tag">Pydantic</span><span class="tag">Socket programming</span></div></div>
+      <div class="group"><h3>Database</h3>
+        <div class="tags"><span class="tag">SQL</span><span class="tag">SQLite</span><span class="tag">PostgreSQL</span><span class="tag">SQLAlchemy</span><span class="tag">psycopg2</span></div></div>
+      <div class="group"><h3>Tools</h3>
+        <div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">PyCharm</span><span class="tag">Jupyter Notebook</span><span class="tag">scikit-learn</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Seaborn</span><span class="tag">Arduino IDE</span><span class="tag">Blynk</span><span class="tag">Selenium</span><span class="tag">BeautifulSoup</span><span class="tag">OpenCV</span><span class="tag">Tkinter</span><span class="tag">AWS fundamentals</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Internship -->
+<section id="experience">
+  <div class="wrap">
+    <h2>Internship and training</h2>
+
+    <div class="item">
+      <h3>NSDC Internship, Edunet Foundation</h3>
+      <div class="when">October 2024 – March 2025</div>
+      <ul>
+        <li>Learned Python, machine learning, deep learning, data visualization and API integration, with a focus on energy-efficient Green AI.</li>
+        <li>Applied AI techniques to real-world problems in team-based projects.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <h3>Green Skills and AI Workshop, Skills4Future (Edunet Foundation)</h3>
+      <ul><li>Practised linear and logistic regression, K-means clustering, neural networks and deep learning in Jupyter notebooks.</li>
+      <li>Explored computer vision for waste sorting, forest fire detection from satellite imagery, and data visualization with Seaborn.</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+
+    <!-- Project 1 -->
+    <article class="card">
+      <div class="card-head">
+        <h3>Rainfall Prediction using Machine Learning</h3>
+        <span class="role">Developer and presentation lead</span>
+      </div>
+      <div class="tags" aria-label="Tech stack">
+        <span class="tag">Python</span><span class="tag">Random Forest</span><span class="tag">scikit-learn</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Joblib</span><span class="tag">FastAPI</span><span class="tag">Pydantic</span><span class="tag">Uvicorn</span>
+      </div>
+
+      <div class="part">
+        <h4>Problem</h4>
+        <p>Rainfall forecasts help with farm planning, water management and disaster preparedness. This project explores how a classifier can turn seven weather readings (pressure, dew point, humidity, cloud cover, sunshine, wind direction and wind speed) into a simple Rainfall or No Rainfall answer, behind a web form anyone can use.</p>
+      </div>
+
+      <div class="part">
+        <h4>Architecture</h4>
+        <div class="ph diagram"><img src="images/project1-diagram.png" alt="Architecture diagram of the rainfall prediction system" loading="lazy"><span>Add images/project1-diagram.png</span></div>
+        <p>A Random Forest model saved with Joblib is loaded by a FastAPI app. A browser form sends seven weather values to the /predict endpoint and shows the result.</p>
+      </div>
+
+      <div class="part">
+        <h4>Demo</h4>
+        <div class="actions">
+          <!-- Replace # with your deployed URL -->
+          <a class="btn primary sm" href="#" target="_blank" rel="noopener">Live demo</a>
+          <a class="btn sm" href="https://github.com/sandeep52003/rainfall_prediction-GreenAI.git" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <div class="shots" style="grid-template-columns:repeat(2,1fr)">
+          <div class="ph"><img src="images/project1-screenshot1.png" alt="Rainfall prediction form with weather inputs" loading="lazy"><span>project1-screenshot1.png</span></div>
+          <div class="ph"><img src="images/project1-screenshot2.png" alt="Rainfall prediction result" loading="lazy"><span>project1-screenshot2.png</span></div>
+        </div>
+      </div>
+
+      <div class="part">
+        <h4>Results</h4>
+        <div class="badges">
+          <div class="badge"><b>7</b><span>weather inputs</span></div>
+          <div class="badge"><b>2</b><span>output classes: rain / no rain</span></div>
+          <div class="badge"><b>1</b><span>REST endpoint (/predict) with API docs</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Project 2 -->
+    <article class="card">
+      <div class="card-head">
+        <h3>IoT-Based Hydroponics System for Smart Farming</h3>
+        <span class="role">System designer, circuit developer and presentation lead</span>
+      </div>
+      <div class="tags" aria-label="Tech stack">
+        <span class="tag">ESP8266 NodeMCU</span><span class="tag">DHT11</span><span class="tag">LDR</span><span class="tag">Blynk IoT</span><span class="tag">I2C LCD</span><span class="tag">4-channel relay</span><span class="tag">Arduino IDE</span>
+      </div>
+
+      <div class="part">
+        <h4>Problem</h4>
+        <p>Growing plants without soil needs steady light, airflow and water circulation, which are easy to miss when managed by hand. This prototype shows a grower the temperature, humidity and light level, and lets them switch the grow light, fan and pump from a phone.</p>
+      </div>
+
+      <div class="part">
+        <h4>Architecture</h4>
+        <div class="ph diagram"><img src="images/block-diagram.png" alt="Architecture diagram of the hydroponics system" loading="lazy"><span>Add images/block-diagram.png</span></div>
+        <p>An ESP8266 NodeMCU reads the DHT11 and LDR, shows the values on a 16×2 I2C LCD, sends them to Blynk over Wi-Fi, and switches the LED grow light, fan and pump through a relay module.</p>
+      </div>
+
+      <div class="part">
+        <h4>Demo</h4>
+        <div class="actions">
+          <!-- Replace # with a video or demo link if you have one -->
+          <a class="btn primary sm" href="#" target="_blank" rel="noopener">Live demo</a>
+          <a class="btn sm" href="https://github.com/sandeep52003/Hydroponics-IoT-Based-Farming" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <div class="shots">
+          <div class="ph"><img src="images/hydroponics-prototype.png" alt="Hydroponics prototype" loading="lazy"><span>hydroponics-prototype.png</span></div>
+          <div class="ph"><img style="object-fit:contain" src="images/system-flowchart.png" alt="System flowchart" loading="lazy"><span>system-flowchart.png</span></div>
+          <div class="ph"><img src="images/blynk-monitoring-control.png" alt="Blynk monitoring and control screens" loading="lazy"><span>blynk-monitoring-control.png</span></div>
+        </div>
+      </div>
+
+      <div class="part">
+        <h4>Results</h4>
+        <div class="badges">
+          <div class="badge"><b>3</b><span>readings: temperature, humidity, light</span></div>
+          <div class="badge"><b>3</b><span>relay-switched loads: light, fan, pump</span></div>
+          <div class="badge"><b>4</b><span>person final-year team project</span></div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- Certificates -->
+<section id="certificates">
+  <div class="wrap">
+    <h2>Certificates and hackathons</h2>
+
+    <ul class="certs">
+      <li><a href="https://www.netacad.com/recognitions/verify/56488254-1c5c-45f3-b6a5-c4a6696bb392" target="_blank" rel="noopener">JavaScript Essentials 1<small>Cisco Networking Academy</small></a></li>
+      <li><a href="https://media.letsupgrade.net/NBI6vVAD4bS9SV2nVXbSydYhmOU2/6b000518b652cdb9344695a7.pdf" target="_blank" rel="noopener">Git and GitHub with AI Bootcamp<small>LetsUpgrade</small></a></li>
+      <li><a href="https://lnkd.in/p/d9YkpsER" target="_blank" rel="noopener">AWS Cloud Practitioner Essentials<small>Amazon Web Services</small></a></li>
+      <li><a href="https://courses.cognitiveclass.ai/certificates/3729fa5a10d14026a913edcef7141960" target="_blank" rel="noopener">SQL and Relational Databases 101<small>IBM Skills Network</small></a></li>
+      <li><a href="https://unstop.com/certificate-preview/98fdfcba-3641-4a6e-92cc-2ef87807b26d" target="_blank" rel="noopener">Hack 4 Mysore<small>MIT, Mysuru</small></a></li>
+      <li><a href="https://skills4future.in/certificate-verification-master-deck/S4F25_90801" target="_blank" rel="noopener">Green Skills and Artificial Intelligence<small>Edunet Foundation · Skills4Future</small></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Volunteering -->
+<section id="volunteering">
+  <div class="wrap">
+    <h2>Volunteering</h2>
+
+    <div class="item">
+      <h3>HAXLR8, event coordinator</h3>
+      <ul><li>Coordinated the ECE department hackathon at MIT Mysore.</li></ul>
+    </div>
+
+    <div class="item">
+      <h3>Youth For Seva (YFS), volunteer</h3>
+      <div class="when">Chiguru 2023 and 2024</div>
+      <ul><li>Took part in Chiguru, a youth engagement and cultural event, and received the Seva Mitra Award.</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- 5. CONTACT -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>I'm open to Python developer roles. The quickest way to reach me is email.</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:sandeepsandy52003@gmail.com">sandeepsandy52003@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/sandeep-y-g" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">© <span id="yr">2026</span> Sandeep Y G</div>
+</footer>
+
+<script>
+  // Buttons without a real link yet look disabled instead of jumping to the top
+  document.querySelectorAll('a[href="#"]').forEach(function (a) {
+    a.classList.add('off'); a.setAttribute('aria-disabled', 'true'); a.title = 'Coming soon'; a.removeAttribute('target');
+  });
+  // Footer year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  // If an image file is missing, hide the broken icon and keep the dashed placeholder label
+  document.querySelectorAll('.ph img').forEach(function (img) {
+    var label = img.nextElementSibling;
+    img.addEventListener('error', function () { img.style.display = 'none'; });
+    img.addEventListener('load', function () { if (label) label.style.display = 'none'; });
+    if (img.complete && img.naturalWidth && label) label.style.display = 'none';
+  });
+</script>
+<script>
+(function(){
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+var h1=document.querySelector('.hero h1'),nm=h1.textContent;h1.setAttribute('aria-label',nm);h1.textContent='';
+nm.split('').forEach(function(ch,i){var s=document.createElement('span');s.setAttribute('aria-hidden','true');s.className='ch';s.textContent=ch===' '?'\u00a0':ch;s.style.setProperty('--cd',(i*0.05)+'s');h1.appendChild(s);});
+var hero=document.querySelector('.hero'),cv=document.createElement('canvas');cv.id='net';cv.setAttribute('aria-hidden','true');hero.insertBefore(cv,hero.firstChild);
+var ctx=cv.getContext('2d'),W,H,P=[],mx=-999,my=-999,vis=true,loop=false,dpr=Math.min(devicePixelRatio||1,2),col=getComputedStyle(document.documentElement).getPropertyValue('--accent').trim();
+function size(){W=hero.clientWidth;H=hero.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);var n=Math.min(70,Math.round(W/16));P=[];for(var i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35});draw();}
+function draw(){ctx.clearRect(0,0,W,H);ctx.fillStyle=col;ctx.strokeStyle=col;ctx.lineWidth=1;
+for(var i=0;i<P.length;i++){var p=P[i];if(!rm){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;}
+ctx.globalAlpha=.7;ctx.beginPath();ctx.arc(p.x,p.y,1.6,0,6.283);ctx.fill();
+for(var j=i+1;j<P.length;j++){var q=P[j],d=Math.hypot(p.x-q.x,p.y-q.y);if(d<120){ctx.globalAlpha=(1-d/120)*.35;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke();}}
+var dm=Math.hypot(p.x-mx,p.y-my);if(dm<160){ctx.globalAlpha=(1-dm/160)*.6;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(mx,my);ctx.stroke();}}
+if(vis&&!rm){requestAnimationFrame(draw);}else{loop=false;}}
+function start(){if(!loop&&!rm){loop=true;draw();}}
+hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top;});
+hero.addEventListener('pointerleave',function(){mx=my=-999;});
+new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis)start();}).observe(hero);
+addEventListener('resize',size);size();start();
+if(matchMedia('(hover:hover)').matches&&!rm){document.querySelectorAll('.card').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--ry',(((e.clientX-r.left)/r.width-.5)*3)+'deg');c.style.setProperty('--rx',(-((e.clientY-r.top)/r.height-.5)*3)+'deg');});c.addEventListener('pointerleave',function(){c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg');});});}
+
+var bar=document.createElement('div');bar.className='bar';document.body.appendChild(bar);
+function pg(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;bar.style.width=(m>0?h.scrollTop/m*100:0)+'%';}
+addEventListener('scroll',pg,{passive:true});pg();
+var els=document.querySelectorAll('.hero h1,.hero p,.hero .actions,h2,.card,.group,.item,.certs li,.contact p,.contact .actions');
+els.forEach(function(el){el.classList.add('rv');var k=Array.prototype.indexOf.call(el.parentNode.children,el);el.style.setProperty('--d',(Math.min(k,6)*0.07)+'s');});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+els.forEach(function(el){io.observe(el);});
+function count(b){var m=b.textContent.match(/^(\d+)(%?)$/);if(!m||rm)return;var to=+m[1],suf=m[2],t0=null;b.textContent='0'+suf;
+function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1100,1);b.textContent=Math.round(to*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(f);}requestAnimationFrame(f);}
+var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){count(e.target.querySelector('b'));io2.unobserve(e.target);}});},{threshold:.6});
+document.querySelectorAll('.badge').forEach(function(b){io2.observe(b);});
+})();
+</script>
+</body>
+</html>

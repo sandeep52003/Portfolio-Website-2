@@ -26,3 +26,6 @@ A responsive, single-page portfolio built with HTML, CSS and vanilla JavaScript.
 - Add a professional contact email if you want direct email contact displayed.
 
 No framework or build command is required. In Vercel, select **Other** as the framework preset and leave build/install commands empty.
+
+
+The hero section includes `images/sandeep-hoodie-portrait.jpg` as its portrait asset. Keep this file in the images folder when deploying.

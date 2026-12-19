@@ -92,10 +92,12 @@ An interactive certificate gallery featuring 10 certificates and achievements, w
 | Category | Technologies |
 |---|---|
 | Programming Languages | Python, SQL, C, C++ |
-| Backend Development | FastAPI, Django, Flask, REST APIs |
+| Backend development | FastAPI, REST APIs |
+| Frameworks explored in coursework | Django, Flask |
 | Data & Machine Learning | Data Analysis, Data Visualization, Random Forest |
 | Frontend | HTML5, CSS3, JavaScript |
-| Tools & Platforms | Git, GitHub, AWS Fundamentals, Vercel |
+| Tools & Platforms | Git, GitHub, Vercel |
+| Cloud learning | AWS Cloud Practitioner Essentials (course completion) |
 | IoT | ESP8266, Arduino, Blynk |
 
 ---

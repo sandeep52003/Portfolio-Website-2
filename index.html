@@ -729,6 +729,30 @@
       border-radius: 4px;
     }
 
+    .cert-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+    }
+    .cert-action {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      border: 0;
+      background: transparent;
+      color: var(--accent);
+      padding: 0;
+      font: 600 11px var(--sans);
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .cert-action:hover { text-decoration: underline; }
+    .cert-verify-link { color: #62bd91; }
+
     /* Claude Academy credential card */
     .claude-cert-card { text-decoration: none; color: inherit; display: block; }
     .claude-cert-thumb {
@@ -1602,10 +1626,10 @@
               <span class="cert-issuer">Amazon Web Services (AWS)</span>
               <h3>AWS Cloud Practitioner Essentials</h3>
               <span class="cert-meta">Completed: Nov 23, 2026</span>
-            </div>
+            <div class="cert-actions"><button class="cert-action cert-view-btn" type="button">View certificate ↗</button></div></div>
           </div>
 
-          <a class="cert-card claude-cert-card" data-cat="tech" data-title="Claude Code in Action — Claude Academy" href="https://academy.claude.com/verify/a475c7ebed3919ec4870bf0fd19b1e20" target="_blank" rel="noreferrer">
+          <div class="cert-card claude-cert-card" data-cat="tech" data-title="Claude Code in Action — Claude Academy" data-verify="https://academy.claude.com/verify/a475c7ebed3919ec4870bf0fd19b1e20">
             <div class="cert-thumb claude-cert-thumb">
               <div class="claude-cert-art">
                 <span class="claude-cert-ring">COURSE COMPLETION BADGE</span>
@@ -1621,8 +1645,8 @@
               <span class="cert-issuer">Claude Academy</span>
               <h3>Claude Code in Action</h3>
               <span class="cert-meta">Issued: Dec 16, 2026 · <span class="cert-verify">Verified badge ↗</span></span>
-            </div>
-          </a>
+            <div class="cert-actions"><button class="cert-action cert-view-btn" type="button">View certificate ↗</button></div></div>
+          </div>
 
           <div class="cert-card" data-cat="tech" data-title="SQL and Relational Databases 101 (DB0101EN) — IBM Skills Network">
             <div class="cert-thumb">
@@ -1633,7 +1657,7 @@
               <span class="cert-issuer">IBM Skills Network / Cognitive Class</span>
               <h3>SQL and Relational Databases 101 (DB0101EN)</h3>
               <span class="cert-meta">Nov 20, 2026 · ID: 3729fa5a10d14026</span>
-            </div>
+            <div class="cert-actions"><button class="cert-action cert-view-btn" type="button">View certificate ↗</button></div></div>
           </div>
 
           <div class="cert-card" data-cat="tech" data-title="JavaScript Essentials 1 — Cisco Networking Academy & JS Institute">
@@ -1645,7 +1669,7 @@
               <span class="cert-issuer">Cisco Networking Academy & JS Institute</span>
               <h3>JavaScript Essentials 1</h3>
               <span class="cert-meta">Nov 23, 2026 · ID: 56488254-1c5c</span>
-            </div>
+            <div class="cert-actions"><button class="cert-action cert-view-btn" type="button">View certificate ↗</button></div></div>
           </div>
 
           <div class="cert-card" data-cat="tech" data-title="Green Skills and Artificial Intelligence (Skills4Future) — Edunet Foundation & AICTE">
@@ -1657,7 +1681,7 @@
               <span class="cert-issuer">Edunet Foundation · AICTE · Shell</span>
               <h3>Green Skills & Artificial Intelligence (Skills4Future)</h3>
               <span class="cert-meta">Oct 2024 – Mar 2025 · ID: S4F25_90801</span>
-            </div>
+            <div class="cert-actions"><button class="cert-action cert-view-btn" type="button">View certificate ↗</button></div></div>
           </div>
 
           <div class="cert-card" data-cat="tech" data-title="Git & GitHub with AI Bootcamp — LetsUpgrade, NSDC & GDG MAD">
@@ -1669,7 +1693,7 @@
               <span class="cert-issuer">LetsUpgrade · NSDC · GDG MAD</span>
               <h3>Git & GitHub with AI Bootcamp</h3>
               <span class="cert-meta">Nov 20, 2026 · ID: 6accbb0bead58</span>
-            </div>
+            <div class="cert-actions"><button class="cert-action cert-view-btn" type="button">View certificate ↗</button></div></div>
           </div>
 
           <div class="cert-card" data-cat="leadership" data-title="Hack 4 Mysore — Certificate of Participation (MIT Mysore & Unstop)">
@@ -1681,7 +1705,7 @@
               <span class="cert-issuer">MIT Mysore · Unstop</span>
               <h3>Hack 4 Mysore Hackathon</h3>
               <span class="cert-meta">Team 688639-U896A9YJ</span>
-            </div>
+            <div class="cert-actions"><button class="cert-action cert-view-btn" type="button">View certificate ↗</button></div></div>
           </div>
 
           <div class="cert-card" data-cat="leadership" data-title="HAXLR8 Hackathon Coordinator — Dept. of ECE, MIT Mysore">
@@ -1693,7 +1717,7 @@
               <span class="cert-issuer">Maharaja Institute of Technology, Mysore</span>
               <h3>HAXLR8 ECE Hackathon Coordinator</h3>
               <span class="cert-meta">Nov 15–16, 2024</span>
-            </div>
+            <div class="cert-actions"><button class="cert-action cert-view-btn" type="button">View certificate ↗</button></div></div>
           </div>
 
           <div class="cert-card" data-cat="leadership" data-title="Seva Mitra Award — Youth For Seva">
@@ -1705,7 +1729,7 @@
               <span class="cert-issuer">Youth For Seva (YFS)</span>
               <h3>Seva Mitra Award — Community Volunteering</h3>
               <span class="cert-meta">Jul 25, 2024 · Mysuru</span>
-            </div>
+            <div class="cert-actions"><button class="cert-action cert-view-btn" type="button">View certificate ↗</button></div></div>
           </div>
 
           <div class="cert-card" data-cat="leadership" data-title="Chiguru 2024 Volunteering Certificate — Youth For Seva">
@@ -1717,7 +1741,7 @@
               <span class="cert-issuer">Youth For Seva (YFS)</span>
               <h3>Chiguru 2024 — Event Volunteer</h3>
               <span class="cert-meta">Feb 1–4, 2024 · Mysuru</span>
-            </div>
+            <div class="cert-actions"><button class="cert-action cert-view-btn" type="button">View certificate ↗</button></div></div>
           </div>
 
           <div class="cert-card" data-cat="leadership" data-title="Chiguru 2023 Volunteering Certificate — Youth For Seva">
@@ -1729,7 +1753,7 @@
               <span class="cert-issuer">Youth For Seva (YFS)</span>
               <h3>Chiguru 2023 — Event Volunteer</h3>
               <span class="cert-meta">Feb 18–19, 2023 · Mysuru</span>
-            </div>
+            <div class="cert-actions"><button class="cert-action cert-view-btn" type="button">View certificate ↗</button></div></div>
           </div>
         </div>
       </div>
@@ -1871,12 +1895,24 @@
     const modalTitle = document.getElementById('modalTitle');
     const modalClose = document.getElementById('modalClose');
 
+    function openCertificateViewer(card) {
+      const img = card.querySelector('.cert-thumb img');
+      if (!img) return;
+      modalImg.src = img.src;
+      modalImg.alt = card.dataset.title || 'Certificate full view';
+      modalTitle.textContent = card.dataset.title || 'Certificate Preview';
+      modal.classList.add('open');
+    }
+
     certCards.forEach(card => {
-      card.addEventListener('click', () => {
-        const img = card.querySelector('img');
-        modalImg.src = img.src;
-        modalTitle.textContent = card.dataset.title;
-        modal.classList.add('open');
+      const viewButton = card.querySelector('.cert-view-btn');
+      viewButton?.addEventListener('click', event => {
+        event.stopPropagation();
+        openCertificateViewer(card);
+      });
+      card.addEventListener('click', event => {
+        if (event.target.closest('a, button')) return;
+        openCertificateViewer(card);
       });
     });
 

@@ -1000,6 +1000,58 @@
       gap: 24px;
     }
 
+    /* Digital badges gallery */
+    .badge-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 340px));
+      gap: 24px;
+    }
+    .badge-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+    }
+    .badge-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.3);
+    }
+    .badge-art {
+      min-height: 235px;
+      padding: 22px;
+      display: grid;
+      place-items: center;
+      background: radial-gradient(circle at 50% 45%, rgba(153, 205, 185, 0.2), transparent 65%), #17231f;
+      border-bottom: 1px solid var(--line);
+    }
+    .badge-art img {
+      display: block;
+      width: min(100%, 225px);
+      max-height: 210px;
+      object-fit: contain;
+      filter: drop-shadow(0 12px 22px rgba(0,0,0,.28));
+    }
+    .badge-content { padding: 20px; }
+    .badge-kicker {
+      color: #75c5a0;
+      font: 10px var(--mono);
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+    }
+    .badge-content h3 { margin: 9px 0 7px; font-size: 19px; }
+    .badge-content p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
+    .badge-actions { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px; }
+    .badge-actions a {
+      color: var(--accent);
+      font: 600 11px var(--sans);
+      text-decoration: none;
+    }
+    .badge-actions a:hover { text-decoration: underline; }
+
     .cert-card {
       background: var(--surface);
       border: 1px solid var(--line);
@@ -1376,6 +1428,7 @@
         <a href="#work">Projects</a>
         <a href="#skills">Capabilities</a>
         <a href="#certificates">Certificates</a>
+        <a href="#badges">Badges</a>
         <a class="nav-cta" href="#contact">Let’s talk <span>↗</span></a>
       </div>
       <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
@@ -1757,11 +1810,40 @@
       </div>
     </section>
 
-    <!-- 06 / CONTACT SECTION (Modern Two-Column Layout + Direct Message Form) -->
+    <!-- 06 / DIGITAL BADGES -->
+    <section class="section-pad" id="badges">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="section-index">06 / DIGITAL BADGES</div>
+            <h2>Badges &<br><em>recognition.</em></h2>
+          </div>
+          <p>Digital credentials earned through learning and skills development.</p>
+        </div>
+        <div class="badge-grid">
+          <article class="badge-card">
+            <div class="badge-art">
+              <img src="certificates/claude-code-in-action.webp" alt="Claude Academy Claude Code in Action completion badge" loading="lazy" />
+            </div>
+            <div class="badge-content">
+              <span class="badge-kicker">Completion badge · Claude Academy</span>
+              <h3>Claude Code in Action</h3>
+              <p>Issued December 16, 2026</p>
+              <div class="badge-actions">
+                <a href="certificates/claude-code-in-action.webp" target="_blank" rel="noopener noreferrer">View badge ↗</a>
+                <a href="https://academy.claude.com/verify/a475c7ebed3919ec4870bf0fd19b1e20" target="_blank" rel="noopener noreferrer">Verify credential ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 / CONTACT SECTION (Modern Two-Column Layout + Direct Message Form) -->
     <section class="section-pad contact-section" id="contact">
       <div class="container contact-grid">
         <div class="contact-left">
-          <div class="section-index">06 / GET IN TOUCH</div>
+          <div class="section-index">07 / GET IN TOUCH</div>
           <h2>Let’s build<br><em>something great.</em></h2>
           <p>Actively looking for entry-level Python Backend Developer and Software Engineering opportunities. Reach out directly via email, phone, or send a quick message.</p>
 

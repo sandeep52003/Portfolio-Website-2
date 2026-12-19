@@ -729,6 +729,144 @@
       border-radius: 4px;
     }
 
+    /* Linklet project preview */
+    .linklet-preview {
+      background:
+        radial-gradient(circle at 85% 12%, rgba(104, 181, 255, 0.14), transparent 38%),
+        linear-gradient(145deg, #171a28, #10121b 72%);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .linklet-preview-content {
+      padding: clamp(20px, 3vw, 32px);
+      display: flex;
+      flex-direction: column;
+      gap: 17px;
+      flex: 1;
+      justify-content: center;
+    }
+
+    .linklet-brand {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.8px;
+    }
+
+    .linklet-brand-mark {
+      display: grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--accent-grad);
+      color: #fff;
+      font-size: 16px;
+    }
+
+    .linklet-live {
+      margin-left: auto;
+      color: #4ade80;
+      font: 10px var(--mono);
+      letter-spacing: 1px;
+      border: 1px solid rgba(74, 222, 128, 0.28);
+      border-radius: 999px;
+      padding: 5px 9px;
+    }
+
+    .linklet-kicker {
+      color: #dfe3f1;
+      font-size: clamp(15px, 1.8vw, 20px);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin: 4px 0 0;
+    }
+
+    .linklet-field {
+      display: grid;
+      gap: 8px;
+      padding: 12px 14px;
+      background: rgba(8, 10, 17, 0.7);
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      min-width: 0;
+    }
+
+    .linklet-field span,
+    .linklet-preview-stats span {
+      color: var(--muted);
+      font: 9px var(--mono);
+      letter-spacing: 1px;
+    }
+
+    .linklet-field strong {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      color: #dfe3f1;
+      font: 11px var(--mono);
+    }
+
+    .linklet-field .linklet-short {
+      color: #b99aff;
+    }
+
+    .linklet-preview-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .linklet-preview-stats div {
+      display: grid;
+      gap: 5px;
+      padding: 10px;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      min-width: 0;
+    }
+
+    .linklet-preview-stats strong {
+      font-size: 17px;
+      color: #fff;
+    }
+
+    .linklet-preview-stats span {
+      font-size: 8px;
+      white-space: nowrap;
+    }
+
+    .linklet-preview-footer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+      color: #aeb5c8;
+      font: 9px var(--mono);
+      letter-spacing: 1px;
+    }
+
+    .linklet-preview-footer span {
+      padding: 5px 8px;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+    }
+
+    .project-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+
+    .project-actions .arrow-link {
+      margin-top: 16px;
+    }
+
     /* 04 / Technical Capabilities */
     .skill-grid {
       display: grid;
@@ -1317,27 +1455,30 @@
 
         <!-- Project 02 -->
         <article class="project project-reverse">
-          <div class="project-visual">
-            <div class="browser-bar"><i></i><i></i><i></i><span>POST /api/v1/shorten · Live Sandbox</span></div>
-            <div class="url-demo-box">
-              <label>TRY LIVE URL SHORTENER SIMULATION</label>
-              <div class="url-input-row">
-                <input type="text" id="demoUrlInput" value="https://github.com/sandeep52003/rainfall_prediction-GreenAI" aria-label="Long URL input" />
-                <button type="button" id="demoShortenBtn">Shorten</button>
+          <div class="project-visual linklet-preview">
+            <div class="browser-bar"><i></i><i></i><i></i><span>LINKLET · URL WORKSPACE</span></div>
+            <div class="linklet-preview-content">
+              <div class="linklet-brand"><span class="linklet-brand-mark">L</span><span>linklet</span><span class="linklet-live">LIVE</span></div>
+              <p class="linklet-kicker">TURN LONG LINKS INTO SHORT LINKS</p>
+              <div class="linklet-field"><span>DESTINATION URL</span><strong>https://yourwebsite.com/your-long-url…</strong></div>
+              <div class="linklet-field"><span>YOUR SHORT LINK</span><strong class="linklet-short">linklet-url-shortener…</strong></div>
+              <div class="linklet-preview-stats">
+                <div><strong>01</strong><span>CREATE LINKS</span></div>
+                <div><strong>02</strong><span>TRACK CLICKS</span></div>
+                <div><strong>03</strong><span>MANAGE LINKS</span></div>
               </div>
-              <div class="url-result">
-                <span id="demoShortOutput">https://syg.link/aB91x</span>
-                <span style="font-size:10px;color:#4ade80">201 CREATED</span>
-              </div>
-              <small style="font:11px var(--mono);color:var(--muted)">Validates URI schema, generates collision-free Base62 hash keys, and maps HTTP 301/302 redirects via SQL.</small>
+              <div class="linklet-preview-footer"><span>FASTAPI</span><span>POSTGRESQL</span><span>VERCEL</span></div>
             </div>
           </div>
           <div class="project-info">
-            <div class="project-top"><span>REST API ARCHITECTURE</span><span>02 / 03</span></div>
-            <h3>URL Shortener<br><em>REST API</em></h3>
-            <p>Backend service built to validate incoming long URLs, generate deterministic Base62 short slugs, handle low-latency HTTP redirects, and persist link analytics cleanly in a relational SQL database.</p>
-            <div class="tags"><span>Python</span><span>REST API</span><span>SQL</span><span>HTTP Redirects</span></div>
-            <a class="arrow-link" href="https://github.com/sandeep52003" target="_blank" rel="noreferrer">Explore Repositories on GitHub <span>↗</span></a>
+            <div class="project-top"><span>FULL-STACK BACKEND PROJECT</span><span>02 / 03</span></div>
+            <h3>Linklet<br><em>URL Shortener</em></h3>
+            <p>Designed, built, and deployed a full-stack URL shortener with a FastAPI REST API and a responsive web interface. It supports random and custom short codes, optional link expiry, HTTP redirects, click tracking, link statistics, and link deletion. PostgreSQL persistence is configured through Neon.</p>
+            <div class="tags"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>SQLAlchemy</span><span>JavaScript</span><span>Vercel</span></div>
+            <div class="project-actions">
+              <a class="arrow-link" href="https://linklet-url-shortener-sandy-b84a.vercel.app/" target="_blank" rel="noreferrer">Open Live Demo <span>↗</span></a>
+              <a class="arrow-link" href="https://github.com/sandeep52003/URL-Shortener-REST-API" target="_blank" rel="noreferrer">View Source Code <span>↗</span></a>
+            </div>
           </div>
         </article>
 
@@ -1652,19 +1793,6 @@
           btn.textContent = val;
         }
       });
-    });
-
-    // Interactive URL Shortener Demo
-    const shortenBtn = document.getElementById('demoShortenBtn');
-    const urlInput = document.getElementById('demoUrlInput');
-    const shortOutput = document.getElementById('demoShortOutput');
-    shortenBtn?.addEventListener('click', () => {
-      const raw = urlInput.value.trim();
-      if (!raw) return;
-      const chars = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
-      let hash = '';
-      for (let i = 0; i < 5; i++) hash += chars[Math.floor(Math.random() * chars.length)];
-      shortOutput.textContent = `https://syg.link/${hash}`;
     });
 
     // Certificate category filter

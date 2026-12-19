@@ -1035,15 +1035,27 @@
       object-fit: contain;
       filter: drop-shadow(0 12px 22px rgba(0,0,0,.28));
     }
-    .badge-art img.claude-circle-crop {
+    .claude-circle-frame {
       width: 184px;
       height: 184px;
+      border-radius: 50%;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      flex: 0 0 184px;
+      box-shadow: 0 10px 24px rgba(0,0,0,.32);
+      background: #17191f;
+    }
+    .badge-art .claude-circle-frame img.claude-circle-crop {
+      width: 100%;
+      height: 100%;
       max-height: none;
       object-fit: cover;
       object-position: center center;
-      border-radius: 50%;
-      clip-path: circle(50%);
-      filter: drop-shadow(0 10px 20px rgba(0,0,0,.3));
+      border-radius: 0;
+      clip-path: none;
+      transform: scale(1.8);
+      filter: none;
     }
     .badge-content { padding: 20px; }
     .badge-kicker {
@@ -1847,7 +1859,7 @@
 
           <article class="badge-card">
             <div class="badge-art">
-              <img class="claude-circle-crop" src="certificates/claude-academy-badge-claude-code-in-action.jpg" alt="Circular Claude Academy Claude Code in Action badge emblem" loading="eager" />
+              <div class="claude-circle-frame"><img class="claude-circle-crop" src="certificates/claude-academy-badge-claude-code-in-action.jpg" alt="Claude Academy Claude Code in Action badge centre emblem" loading="eager" /></div>
             </div>
             <div class="badge-content">
               <span class="badge-kicker">Completion badge · Claude Academy</span>

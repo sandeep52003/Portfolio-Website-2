@@ -64,7 +64,7 @@ I enjoy solving problems, exploring new technologies, and continuously improving
 
 ### 3. Certificates and Achievements
 
-An interactive certificate gallery featuring 10 certificates and achievements, with category filters and full-resolution image previews.
+An interactive certificate gallery featuring 11 certificates and achievements, with category filters, full-resolution image previews, and an official verification link where the issuer provides one.
 
 | Certificate / Achievement | Organization |
 |---|---|
@@ -73,6 +73,7 @@ An interactive certificate gallery featuring 10 certificates and achievements, w
 | JavaScript Essentials 1 | Cisco Networking Academy |
 | Green Skills and Artificial Intelligence | Edunet Foundation, AICTE & Shell |
 | Git & GitHub with AI Bootcamp | LetsUpgrade, NSDC & GDG MAD |
+| Claude Code in Action | Claude Academy — [Verify credential](https://academy.claude.com/verify/a475c7ebed3919ec4870bf0fd19b1e20) |
 | Hack 4 Mysore | MIT Mysore & Unstop |
 | HAXLR8 Hackathon Coordinator | Department of ECE, MIT Mysore |
 | Seva Mitra Award | Youth For Seva |
@@ -117,6 +118,7 @@ Portfolio-Website-2/
 │
 └── certificates/
     ├── aws-cloud-practitioner.jpg
+    ├── claude-code-in-action.webp
     ├── ibm-sql-databases.jpg
     ├── cisco-javascript-essentials.jpg
     ├── edunet-green-ai.jpg

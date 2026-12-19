@@ -729,6 +729,39 @@
       border-radius: 4px;
     }
 
+    /* Claude Academy credential card */
+    .claude-cert-card { text-decoration: none; color: inherit; display: block; }
+    .claude-cert-thumb {
+      background: #659b88;
+      padding: 22px;
+      display: grid;
+      place-items: center;
+      min-height: 220px;
+      overflow: hidden;
+    }
+    .claude-cert-art {
+      width: min(100%, 270px);
+      aspect-ratio: 1.22;
+      background: #c2d6cf;
+      color: #111;
+      clip-path: polygon(50% 0%, 88% 8%, 100% 48%, 88% 88%, 50% 100%, 12% 88%, 0 48%, 12% 8%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      text-align: center;
+      padding: 22px;
+      box-sizing: border-box;
+    }
+    .claude-cert-ring { color: #659b88; font: 8px var(--mono); letter-spacing: 2px; }
+    .claude-cert-gear { color: #659b88; font-size: 25px; line-height: 1.1; }
+    .claude-cert-art strong { font: 700 clamp(19px, 3vw, 27px)/1.05 Georgia, serif; letter-spacing: -1px; }
+    .claude-cert-presented { margin-top: 7px; font: 11px Georgia, serif; }
+    .claude-cert-art b { font: 17px Georgia, serif; }
+    .claude-cert-art small { margin-top: 6px; color: #426f60; font: 7px var(--mono); letter-spacing: 1px; }
+    .cert-verify { color: var(--accent); }
+
     /* Linklet project preview */
     .linklet-preview {
       background:
@@ -1554,8 +1587,8 @@
         </div>
 
         <div class="filter-bar" role="tablist" aria-label="Filter certificates">
-          <button class="filter-btn active" data-filter="all">All (10)</button>
-          <button class="filter-btn" data-filter="tech">Cloud, SQL & Code (5)</button>
+          <button class="filter-btn active" data-filter="all">All (11)</button>
+          <button class="filter-btn" data-filter="tech">Cloud, SQL & Code (6)</button>
           <button class="filter-btn" data-filter="leadership">Hackathons & Leadership (5)</button>
         </div>
 
@@ -1571,6 +1604,25 @@
               <span class="cert-meta">Completed: Nov 23, 2026</span>
             </div>
           </div>
+
+          <a class="cert-card claude-cert-card" data-cat="tech" data-title="Claude Code in Action — Claude Academy" href="https://academy.claude.com/verify/a475c7ebed3919ec4870bf0fd19b1e20" target="_blank" rel="noreferrer">
+            <div class="cert-thumb claude-cert-thumb">
+              <div class="claude-cert-art">
+                <span class="claude-cert-ring">COURSE COMPLETION BADGE</span>
+                <span class="claude-cert-gear">⌘</span>
+                <strong>Claude Code<br/>in action</strong>
+                <span class="claude-cert-presented">Presented to</span>
+                <b>Sandeep Y G</b>
+                <small>CLAUDE ACADEMY · DEC 16, 2026</small>
+              </div>
+              <span class="cert-zoom-pill">Verify credential ↗</span>
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">Claude Academy</span>
+              <h3>Claude Code in Action</h3>
+              <span class="cert-meta">Issued: Dec 16, 2026 · <span class="cert-verify">Verified badge ↗</span></span>
+            </div>
+          </a>
 
           <div class="cert-card" data-cat="tech" data-title="SQL and Relational Databases 101 (DB0101EN) — IBM Skills Network">
             <div class="cert-thumb">

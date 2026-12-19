@@ -1897,7 +1897,11 @@
 
     function openCertificateViewer(card) {
       const img = card.querySelector('.cert-thumb img');
-      if (!img) return;
+      if (!img) {
+        const verifyUrl = card.dataset.verify;
+        if (verifyUrl) window.open(verifyUrl, '_blank', 'noopener,noreferrer');
+        return;
+      }
       modalImg.src = img.src;
       modalImg.alt = card.dataset.title || 'Certificate full view';
       modalTitle.textContent = card.dataset.title || 'Certificate Preview';

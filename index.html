@@ -1035,6 +1035,16 @@
       object-fit: contain;
       filter: drop-shadow(0 12px 22px rgba(0,0,0,.28));
     }
+    .badge-art img.claude-circle-crop {
+      width: 184px;
+      height: 184px;
+      max-height: none;
+      object-fit: cover;
+      object-position: center center;
+      border-radius: 50%;
+      clip-path: circle(50%);
+      filter: drop-shadow(0 10px 20px rgba(0,0,0,.3));
+    }
     .badge-content { padding: 20px; }
     .badge-kicker {
       color: #75c5a0;
@@ -1837,14 +1847,13 @@
 
           <article class="badge-card">
             <div class="badge-art">
-              <img src="certificates/claude-academy-badge-claude-code-in-action.jpg" alt="Claude Academy Claude Code in Action completion badge" loading="eager" />
+              <img class="claude-circle-crop" src="certificates/claude-academy-badge-claude-code-in-action.jpg" alt="Circular Claude Academy Claude Code in Action badge emblem" loading="eager" />
             </div>
             <div class="badge-content">
               <span class="badge-kicker">Completion badge · Claude Academy</span>
               <h3>Claude Code in Action</h3>
               <p>Issued December 16, 2026.</p>
               <div class="badge-actions">
-                <a href="certificates/claude-academy-badge-claude-code-in-action.jpg" target="_blank" rel="noopener noreferrer">View badge ↗</a>
                 <a href="https://academy.claude.com/verify/a475c7ebed3919ec4870bf0fd19b1e20" target="_blank" rel="noopener noreferrer">Verify credential ↗</a>
               </div>
             </div>
